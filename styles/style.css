@@ -18,7 +18,6 @@ body {
 	font-family: Inter, Arial, Helvetica, sans-serif;
 	font-size: 2.4rem;
 	line-height: 1.5;
-	margin: 100px;
 }
 
 h1,
@@ -122,5 +121,34 @@ a {
 
 	.badge--small {
 		font-size: 1.2rem;
+	}
+}
+
+/* Lists */
+
+.list {
+	list-style: none;
+	padding-left: 0;
+	color: var(--color-headings);
+}
+
+.list--inline .list__item {
+	display: inline-block;
+	margin-right: 2rem;
+}
+
+.list--tick {
+	list-style-image: url(../images/tick.svg);
+	padding-left: 3rem;
+}
+
+.list--tick .list__item {
+	padding-left: 0.5rem;
+	margin-bottom: 1rem;
+}
+
+@media screen and (min-width: 1024px) {
+	.list--tick .list__item {
+		padding-left: 0;
 	}
 }
