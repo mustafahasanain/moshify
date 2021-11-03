@@ -4,6 +4,7 @@
 	--color-accent: #ff3400;
 	--color-headings: #1b0760;
 	--color-body: #918ca4;
+	--color-body-darker: #5c5577;
 	--color-border: #ccc;
 	--border-radius: 30px;
 }
@@ -397,4 +398,52 @@ a {
 
 .media__title {
 	margin-top: 0;
+}
+
+/* Quotes */
+
+.qoute {
+	color: var(--color-body-darker);
+	font-size: 3rem;
+	font-style: italic;
+}
+
+.qoute__text::before {
+	content: open-quote;
+}
+
+.qoute__text::after {
+	content: close-quote;
+}
+
+.qoute__author {
+	font-size: 3rem;
+	font-style: normal;
+	font-weight: 500;
+	margin-bottom: 0;
+}
+
+.author__organization {
+	color: var(--color-headings);
+	font-size: 2rem;
+	opacity: 0.4;
+}
+
+.qoute__line {
+	bottom: 10px;
+	position: relative;
+}
+
+@media screen and (min-width: 1024px) {
+	.qoute {
+		font-size: 2rem;
+	}
+
+	.qoute__author {
+		font-size: 2.4rem;
+	}
+
+	.author__organization {
+		font-size: 1.6rem;
+	}
 }
