@@ -380,3 +380,21 @@ a {
 		font-size: 1.7rem;
 	}
 }
+
+/* Media Objects */
+
+.media {
+	display: flex; /* to put the icon and the title on same line */
+}
+
+.media__image {
+	margin-top: 1rem;
+}
+
+.media__body {
+	margin: 0 2rem;
+}
+
+.media__title {
+	margin-top: 0;
+}
